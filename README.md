@@ -3,8 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Adarsh Sarthak</h1>
-<h3 align="center">
-BCA Student | IoT & Robotics Enthusiast | Web Developer | Aspiring Software Engineer
+<h3 align="center">A hands-on Software Developer focused on IoT, Embedded Systems, and Modern Web Technologies
 </h3>
 
 <p align="center">
@@ -45,7 +44,6 @@ I enjoy converting **ideas → working systems**, whether it’s a
 
 ### 🌐 Web & Backend
 - HTML | CSS | JavaScript  
-- MERN stack
 - Express.js | React | Node.j
 -  SQL  
 
